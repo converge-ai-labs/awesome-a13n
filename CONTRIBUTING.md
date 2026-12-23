@@ -7,7 +7,7 @@ Suggest a plugin, runnable example, tool, or project built with a13n. [Open a re
 - **Public link:** Use the canonical project, documentation, or write-up. Search the README and open submissions for duplicates.
 - **What it does:** Describe the problem it solves and how it uses a13n in one or two sentences.
 - **How to try it:** Point to installation instructions, a runnable example, a demo, or a write-up with a concrete outcome. A case study can link to an article or demo without publishing its source code.
-- **For Service App plugins:** Link the setup instructions and state the Service version or commit used to build or test the plugin. Give the upstream license if one is published; otherwise say that the upstream project does not specify one. App plugins run with Service process permissions. Listed projects are not security-reviewed or endorsed by this directory.
+- **For App plugins and Connectors:** Link the setup instructions and state the Service or Harness UI version or commit used to build or test the package. Give the upstream license if one is published; otherwise say that the upstream project does not specify one. Plugins run with host process permissions. Listed projects are not security-reviewed or endorsed by this directory.
 
 ## Entry format
 
