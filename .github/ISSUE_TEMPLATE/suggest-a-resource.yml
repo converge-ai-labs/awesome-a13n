@@ -20,6 +20,6 @@ body:
     id: try-it
     attributes:
       label: How can someone try it or see the outcome?
-      description: Link to setup instructions, a runnable example, a demo, or a write-up. For Service App plugins, include the Service version or commit and the upstream license if specified.
+      description: Link to setup instructions, a runnable example, a demo, or a write-up. For plugins and connectors, include the Service or Harness UI version or commit and the upstream license if specified.
     validations:
       required: true
